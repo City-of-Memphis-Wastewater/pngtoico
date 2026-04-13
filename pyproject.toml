@@ -5,8 +5,8 @@ description = "Strip the background from PNG files and gerenate several ico file
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "pillow>=12.1.0",
-    "typer>=0.21.1",
+    "pillow>=12.2.0",
+    "typer>=0.24.1",
 ]
 [project.scripts]
 pyhabitat = "pyhabitat.cli:run_cli"
@@ -14,10 +14,10 @@ pngtoico = "pngtoico.cli:app"
 
 [dependency-groups]
 dev = [
-    "uv>=0.5.0",
-    "pyinstaller>=6.0.0",
+    "uv>=0.11.6",
+    "pyinstaller>=6.19.0",
 ]
 
 [build-system]
-requires = ["setuptools>=61.0.0", "wheel"]
+requires = ["setuptools>=82.0.1", "wheel"]
 build-backend = "setuptools.build_meta"
